@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>プライバシーポリシー | CHRONO</title>
+<style>
+  :root {
+    --navy-deep: #0B1220;
+    --navy: #121B2E;
+    --navy-card: #16213A;
+    --gold: #C9A84C;
+    --gold-soft: #E4CE8C;
+    --text-main: #E8E9EE;
+    --text-sub: #8892A4;
+    --border: rgba(201, 168, 76, 0.18);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--navy-deep);
+    color: var(--text-main);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 64px 24px 120px;
+  }
+
+  header.top {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+
+  .mark {
+    font-size: 13px;
+    letter-spacing: 0.28em;
+    color: var(--gold);
+    font-weight: 600;
+  }
+
+  h1 {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 24px 0 4px;
+    color: var(--text-main);
+  }
+
+  .updated {
+    color: var(--text-sub);
+    font-size: 13px;
+    margin-bottom: 48px;
+  }
+
+  section {
+    margin-bottom: 40px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  section:last-of-type {
+    border-bottom: none;
+  }
+
+  h2 {
+    font-size: 17px;
+    color: var(--gold-soft);
+    font-weight: 700;
+    margin: 0 0 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    background: var(--gold);
+    border-radius: 1px;
+    transform: rotate(45deg);
+    flex-shrink: 0;
+  }
+
+  p, li {
+    font-size: 15px;
+    color: var(--text-main);
+  }
+
+  p { margin: 0 0 14px; }
+
+  ul {
+    margin: 0 0 14px;
+    padding-left: 20px;
+  }
+
+  li { margin-bottom: 8px; }
+
+  .card {
+    background: var(--navy-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 22px;
+    margin: 16px 0;
+  }
+
+  .card p:last-child { margin-bottom: 0; }
+
+  .label {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    background: var(--gold);
+    padding: 3px 9px;
+    border-radius: 4px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  a {
+    color: var(--gold-soft);
+    text-decoration: underline;
+    text-decoration-color: rgba(228, 206, 140, 0.35);
+    text-underline-offset: 3px;
+  }
+  a:hover { text-decoration-color: var(--gold-soft); }
+
+  .contact {
+    background: var(--navy-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px 24px;
+    text-align: center;
+  }
+
+  .contact p { margin-bottom: 6px; color: var(--text-sub); font-size: 14px; }
+  .contact a { font-size: 17px; font-weight: 600; }
+
+  footer {
+    text-align: center;
+    color: var(--text-sub);
+    font-size: 12px;
+    margin-top: 56px;
+    letter-spacing: 0.04em;
+  }
+
+  .en-block {
+    margin-top: 64px;
+    padding-top: 40px;
+    border-top: 1px solid var(--border);
+  }
+
+  .en-block h1 { font-size: 20px; }
+  .en-block h2 { font-size: 15px; }
+  .en-block p, .en-block li { font-size: 14px; color: var(--text-sub); }
+
+  @media (max-width: 480px) {
+    .wrap { padding: 48px 18px 96px; }
+    h1 { font-size: 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <span class="mark">CHRONO</span>
+  </header>
+  <h1>プライバシーポリシー</h1>
+  <p class="updated">最終更新日：2026年7月5日</p>
+
+  <section>
+    <h2>基本方針</h2>
+    <p>
+      CHRONO（以下「本アプリ」）は、個人開発者である花田京弥（以下「開発者」）が提供する、
+      時間の使い方を記録するためのiOS/iPadOSアプリです。本アプリは、ユーザーの記録データを
+      外部サーバーへ送信・収集することは一切行いません。記録データはすべてお使いの端末内に
+      保存されます。
+    </p>
+  </section>
+
+  <section>
+    <h2>収集する情報</h2>
+    <div class="card">
+      <span class="label">端末内のみ</span>
+      <p>
+        本アプリで記録する予定・タスク・場所・時間の記録などのデータは、すべてお使いの
+        端末内（アプリのローカルストレージ）にのみ保存されます。開発者を含む第三者が
+        これらの記録データにアクセスすることはできません。
+      </p>
+    </div>
+    <p>
+      本アプリはアカウント登録・ログイン機能を持たないため、氏名・メールアドレスなどの
+      個人を特定する情報を入力いただくことはありません。
+    </p>
+  </section>
+
+  <section>
+    <h2>広告について</h2>
+    <p>
+      本アプリでは、Google AdMob（Google社が提供する広告配信サービス）を使用して
+      広告を表示しています。広告配信にあたり、Google社および提携する広告ネットワークが、
+      端末の広告識別子（IDFA）やおおまかな地域情報などを取得する場合があります。
+    </p>
+    <p>
+      iOS/iPadOSの「Appによるトラッキングの要求（App Tracking Transparency）」の
+      仕組みに基づき、パーソナライズ広告のための端末情報の取得には、初回起動時に
+      許諾を確認するダイアログが表示されます。「トラッキングしないように要求」を
+      選択した場合でも、広告自体は表示されますが、パーソナライズされない広告が
+      配信されます。
+    </p>
+    <p>
+      広告配信に関するGoogle社のデータの取り扱いについては、以下のGoogle社の
+      ポリシーをご確認ください。
+    </p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a></li>
+      <li><a href="https://www.google.com/about/company/user-consent-policy/" target="_blank" rel="noopener">Google広告のポリシーとユーザーの同意</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>アプリ内課金（サブスクリプション）について</h2>
+    <p>
+      本アプリでは、広告非表示や一部機能の拡張を含む月額・年額のサブスクリプションを
+      提供しています（または将来的に提供予定です）。決済処理はApple社が提供する
+      「Appストア決済（In-App Purchase）」の仕組みを通じて行われ、クレジットカード
+      番号等の決済情報は開発者側では一切取得・保存されません。決済情報の取り扱いに
+      ついては、Apple社の以下のプライバシーポリシーが適用されます。
+    </p>
+    <ul>
+      <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Appleプライバシーポリシー</a></li>
+    </ul>
+    <p>
+      サブスクリプションの契約状況（有効・無効等）は、お使いの端末内にのみ保存され、
+      開発者の外部サーバーへ送信されることはありません。
+    </p>
+  </section>
+
+  <section>
+    <h2>診断データについて</h2>
+    <p>
+      本アプリは、Appleが提供するMetricKitフレームワークを利用して、クラッシュや
+      動作の不具合に関する診断情報を端末内に記録します。これらの診断データは
+      端末内にのみ保存され、開発者が外部から自動的に受け取ることはありません。
+      設定画面から、保存された診断ログをご自身の判断で開発者へ共有（メール等）
+      いただくことは可能ですが、これはユーザーご自身の操作によるものであり、
+      自動的な送信は行われません。
+    </p>
+  </section>
+
+  <section>
+    <h2>ウィジェット・ライブアクティビティ</h2>
+    <p>
+      ホーム画面ウィジェットおよびロック画面のライブアクティビティ機能は、
+      本アプリとウィジェット間でのみ、端末内のApp Group機能を通じてデータを
+      共有しています。この共有は端末内で完結しており、外部への送信は行われません。
+    </p>
+  </section>
+
+  <section>
+    <h2>お子様のプライバシーについて</h2>
+    <p>
+      本アプリは13歳未満のお子様を対象とした設計を行っておらず、意図的にお子様から
+      個人情報を収集することはありません。
+    </p>
+  </section>
+
+  <section>
+    <h2>ポリシーの変更</h2>
+    <p>
+      本ポリシーの内容は、法令の変更や本アプリの機能追加に伴い、予告なく変更される
+      場合があります。重要な変更がある場合は、本ページの更新日を変更してお知らせします。
+    </p>
+  </section>
+
+  <div class="contact">
+    <p>本ポリシーに関するお問い合わせ</p>
+    <a href="mailto:kyou5408@gmail.com">kyou5408@gmail.com</a>
+  </div>
+
+  <footer>&copy; 2026 Kyoya Hanada — CHRONO</footer>
+
+  <div class="en-block">
+    <h1>Privacy Policy (English Summary)</h1>
+    <p class="updated">Last updated: July 5, 2026</p>
+
+    <section>
+      <h2>Overview</h2>
+      <p>
+        CHRONO is a personal time-tracking app for iOS/iPadOS developed by an individual
+        developer, Kyoya Hanada. All of your recorded data (schedules, tasks, places,
+        and time records) is stored locally on your device only. The developer does not
+        collect or have access to this data.
+      </p>
+    </section>
+
+    <section>
+      <h2>Advertising</h2>
+      <p>
+        CHRONO displays ads via Google AdMob. Google and its ad network partners may
+        collect device advertising identifiers (IDFA) and approximate location for ad
+        delivery. On first launch, you will be asked for App Tracking Transparency
+        permission. Ads are shown regardless of your choice; declining tracking results
+        in non-personalized ads. See
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>
+        for details.
+      </p>
+    </section>
+
+    <section>
+      <h2>Subscriptions</h2>
+      <p>
+        CHRONO offers (or will offer) monthly/annual subscriptions for ad removal and
+        expanded features. Payment is processed entirely through Apple's In-App
+        Purchase system; the developer never receives your payment card details. See
+        <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>
+        for how Apple handles payment data. Your subscription status is stored locally
+        on your device only.
+      </p>
+    </section>
+
+    <section>
+      <h2>Diagnostics</h2>
+      <p>
+        CHRONO uses Apple's MetricKit to record crash and performance diagnostics
+        locally on your device. This data is not automatically transmitted anywhere;
+        it can only be shared with the developer if you choose to export it manually.
+      </p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Questions about this policy: <a href="mailto:kyou5408@gmail.com">kyou5408@gmail.com</a></p>
+    </section>
+  </div>
+
+</div>
+</body>
+</html>
